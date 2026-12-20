@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>HISPANIA Speedometer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="dash" class="dash" hidden>
+  <svg class="gauge" viewBox="0 0 300 300" aria-hidden="true">
+    <defs>
+      <linearGradient id="sweep" x1="0" y1="1" x2="1" y2="0">
+        <stop offset="0" stop-color="#ffd23f"/>
+        <stop offset="0.6" stop-color="var(--accent)"/>
+        <stop offset="1" stop-color="#e1142b"/>
+      </linearGradient>
+      <radialGradient id="glass" cx="50%" cy="45%" r="55%">
+        <stop offset="0" stop-color="#2a0c12" stop-opacity="0.80"/>
+        <stop offset="1" stop-color="#12060a" stop-opacity="0.94"/>
+      </radialGradient>
+      <linearGradient id="flag" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#c60b1e"/><stop offset="0.25" stop-color="#c60b1e"/>
+        <stop offset="0.25" stop-color="#ffc400"/><stop offset="0.75" stop-color="#ffc400"/>
+        <stop offset="0.75" stop-color="#c60b1e"/><stop offset="1" stop-color="#c60b1e"/>
+      </linearGradient>
+    </defs>
+    <circle cx="150" cy="150" r="146" fill="url(#glass)"/>
+    <circle cx="150" cy="150" r="145" fill="none" stroke="url(#flag)" stroke-width="5"/>
+    <circle cx="150" cy="150" r="140" fill="none" stroke="#fff3e4" stroke-opacity="0.08" stroke-width="1.5"/>
+    <path id="track" class="track" d=""/>
+    <path id="red" class="redzone" d=""/>
+    <path id="fill" class="fill" d="" stroke="url(#sweep)"/>
+    <g id="ticks"></g>
+    <line id="needle" class="needle" x1="150" y1="44" x2="150" y2="20"/>
+  </svg>
+  <div class="leds" id="leds"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="read">
+    <div class="speed" id="speed">0</div>
+    <div class="units" id="units">KM/H</div>
+  </div>
+  <div class="cap l">MARCHA</div>
+  <div class="gear" id="gear">N</div>
+  <div class="cap r">RPM ×1000</div>
+  <div class="health">
+    <label>MOTOR</label><span><b id="eng"></b></span>
+    <label>CHASIS</label><span><b id="body"></b></span>
+  </div>
+  <div class="plate" id="plateBox"><span class="eu"><i>★</i>E</span><span class="txt" id="plate">HISPANIA</span></div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
