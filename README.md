@@ -1,3 +1,4 @@
+<img width="1920" height="1080" alt="image3" src="https://github.com/user-attachments/assets/d6b24843-a6cc-4163-b6bc-c9a4bdec5764" />
 # HISPANIA Speedometer
 
 [English](#english) · [Español](#español) · [Português](#português) · [Français](#français) · [Deutsch](#deutsch)
